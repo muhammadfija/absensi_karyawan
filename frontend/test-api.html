@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test API Connection</title>
+</head>
+<body>
+    <h1>Testing API Connection</h1>
+    <div id="result"></div>
+    
+    <script>
+        const apiUrl = 'http://127.0.0.1:8000/api';
+        
+        // Test register
+        fetch(`${apiUrl}/register`, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+                name: 'Test User',
+                email: 'test' + Date.now() + '@example.com',
+                password: 'password123'
+            })
+        })
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById('result').innerHTML = '<pre>' + JSON.stringify(data, null, 2) + '</pre>';
+            console.log('Success:', data);
+        })
+        .catch(error => {
+            document.getElementById('result').innerHTML = '<pre style="color:red">Error: ' + error.message + '</pre>';
+            console.error('Error:', error);
+        });
+    </script>
+</body>
+</html>

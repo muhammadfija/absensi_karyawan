@@ -1,0 +1,42 @@
+
+PHP Fatal error:  Trait "Laravel\Sanctum\HasApiTokens" not found in C:\laragon\www\absensi\backend\app\Models\User.php on line 11
+   INFO  Seeding database.  
+
+
+   Symfony\Component\ErrorHandler\Error\FatalError 
+
+  Trait "Laravel\Sanctum\HasApiTokens" not found
+
+  at app\Models\User.php:11
+      7Γûò use Illuminate\Foundation\Auth\User as Authenticatable;
+      8Γûò use Laravel\Sanctum\HasApiTokens;
+      9Γûò use Illuminate\Notifications\Notifiable;
+     10Γûò 
+  Γ₧£  11Γûò class User extends Authenticatable
+     12Γûò {
+     13Γûò     /** @use HasFactory<\Database\Factories\UserFactory> */
+     14Γûò     use HasApiTokens, HasFactory, Notifiable;
+     15Γûò
+
+
+   Whoops\Exception\ErrorException 
+
+  Trait "Laravel\Sanctum\HasApiTokens" not found
+
+  at app\Models\User.php:11
+      7Γûò use Illuminate\Foundation\Auth\User as Authenticatable;
+      8Γûò use Laravel\Sanctum\HasApiTokens;
+      9Γûò use Illuminate\Notifications\Notifiable;
+     10Γûò 
+  Γ₧£  11Γûò class User extends Authenticatable
+     12Γûò {
+     13Γûò     /** @use HasFactory<\Database\Factories\UserFactory> */
+     14Γûò     use HasApiTokens, HasFactory, Notifiable;
+     15Γûò
+
+  1   vendor\filp\whoops\src\Whoops\Run.php:520
+      Whoops\Run::handleError("Trait "Laravel\Sanctum\HasApiTokens" not found", "C:\laragon\www\absensi\backend\app\Models\User.php")
+
+  2   [internal]:0
+      Whoops\Run::handleShutdown()
+
